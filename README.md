@@ -11,9 +11,13 @@ Site institucional e portfólio audiovisual em português. A página é gerada e
 
 ## Conteúdo e mídia
 
-Os seis projetos são demonstrações conceituais. Em `src/content/studio.ts`, cada projeto tem nome, categoria, descrição, texto alternativo e caminhos para imagem e vídeo. Coloque os arquivos correspondentes em `public/media/`. O showreel usa `showreel.mp4`. A abertura usa `hero.webp`, `hero-mobile.webp` e `hero.mp4`. A comparação usa `antes.webp` e `depois.webp`, com versões `-mobile`.
+Os seis projetos são demonstrações conceituais. Edite o nome, a categoria, a descrição, o texto alternativo e o caminho da foto em `src/content/studio.ts` e coloque os arquivos WebP em `public/media/`. A abertura usa `hero.webp` e `hero-mobile.webp`. A comparação usa `antes.webp` e `depois.webp`, com versões `-mobile`.
 
-As imagens produzidas para o site foram comprimidas em WebP. Os clipes e o showreel são montagens silenciosas de imagens animadas, exportadas em MP4/H.264. Para a abertura, use um clipe curto e silencioso e um poster com enquadramento similar. As versões móveis e a preferência por movimento reduzido usam a imagem estática da abertura.
+## Movimento e componentes
+
+`src/components/studio-motion.ts` concentra as timelines GSAP ScrollTrigger da abertura e das seções. O comparador acompanha a rolagem até a primeira interação manual. A vitrine usa o FlipGallery do 21st.dev adaptado em `src/components/ui/flip-gallery.tsx`, com proporções responsivas, fotos persistentes e rotação que pode ser pausada. A configuração de movimento reduzido do sistema desativa a rotação e as timelines de rolagem.
+
+Os componentes de página ficam em `src/components/` e os estilos globais em `src/app/globals.css`. O alias `@/components/ui` resolve para `src/components/ui`, que é o destino convencional dos componentes reutilizáveis do shadcn/ui. A integração usa o código fornecido e o Tailwind CSS 4 existente. Para usar o catálogo pelo CLI no futuro, rode `npx shadcn@latest init` na raiz do projeto, mantenha esse alias para `ui` e revise as alterações no arquivo global para preservar os estilos da VELORA antes de adicionar componentes.
 
 ## Contato e publicação
 

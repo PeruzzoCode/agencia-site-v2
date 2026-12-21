@@ -14,7 +14,6 @@ export type Project = {
   name: string
   category: (typeof categories)[number]
   image: string
-  video: string
   alt: string
   description: string
 }
@@ -27,7 +26,6 @@ export const projects: Project[] = [
     name: 'NOIR',
     category: 'Perfumes',
     image: '/media/noir.webp',
-    video: '/media/noir.mp4',
     alt: 'Frasco âmbar de perfume entre rochas escuras, iluminado por um contraluz laranja',
     description: 'Um perfume em vidro âmbar, cercado por rocha vulcânica. A luz rasante revela o frasco aos poucos.',
   },
@@ -36,7 +34,6 @@ export const projects: Project[] = [
     name: 'AQUA',
     category: 'Cosméticos',
     image: '/media/aqua.webp',
-    video: '/media/aqua.mp4',
     alt: 'Frasco de sérum turquesa envolto em respingos de água',
     description: 'Água em suspensão e reflexos turquesa enquadram um sérum de vidro fosco.',
   },
@@ -45,7 +42,6 @@ export const projects: Project[] = [
     name: 'ÁUREA',
     category: 'Joias e acessórios',
     image: '/media/aurea.webp',
-    video: '/media/aurea.mp4',
     alt: 'Anel escultural de ouro em close sobre um fundo escuro',
     description: 'Um estudo de luz em macro que acompanha as curvas e o polimento de um anel dourado.',
   },
@@ -54,7 +50,6 @@ export const projects: Project[] = [
     name: 'ENTRE LINHAS',
     category: 'Moda',
     image: '/media/entre-linhas.webp',
-    video: '/media/entre-linhas.mp4',
     alt: 'Modelo com casaco escuro em um editorial de moda monocromático',
     description: 'Uma silhueta em movimento, entre concreto e vento, em um editorial monocromático.',
   },
@@ -63,7 +58,6 @@ export const projects: Project[] = [
     name: 'FREQUÊNCIA',
     category: 'Tecnologia',
     image: '/media/frequencia.webp',
-    video: '/media/frequencia.mp4',
     alt: 'Fones de ouvido pretos com contornos iluminados em azul',
     description: 'O desenho industrial de um fone de ouvido ganha volume com luz azul e reflexos metálicos.',
   },
@@ -72,7 +66,6 @@ export const projects: Project[] = [
     name: 'PULSO',
     category: 'Produtos comerciais',
     image: '/media/pulso.webp',
-    video: '/media/pulso.mp4',
     alt: 'Lata vermelha com gotas de condensação e laranja em um cenário quente',
     description: 'Luz de flash, condensação e casca de laranja em uma composição para uma bebida cítrica.',
   },
